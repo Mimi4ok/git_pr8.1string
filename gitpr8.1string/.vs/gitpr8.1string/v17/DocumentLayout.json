@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\university\\pr8.1string\\gitpr8.1string\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C21B6A15-15CF-4BA4-AFED-9ED8514725CF}|gitpr8.1string.vcxproj|D:\\university\\pr8.1string\\gitpr8.1string\\gitpr8.1string.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C21B6A15-15CF-4BA4-AFED-9ED8514725CF}|gitpr8.1string.vcxproj|solutionrelative:gitpr8.1string.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{865438EE-DF67-41C2-8383-F85A70F798BD}|..\\UnitTest1\\UnitTest1.vcxproj|D:\\university\\pr8.1string\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "D:\\university\\pr8.1string\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "D:\\university\\pr8.1string\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "..\\UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-26T04:07:17.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "gitpr8.1string.cpp",
+              "DocumentMoniker": "D:\\university\\pr8.1string\\gitpr8.1string\\gitpr8.1string.cpp",
+              "RelativeDocumentMoniker": "gitpr8.1string.cpp",
+              "ToolTip": "D:\\university\\pr8.1string\\gitpr8.1string\\gitpr8.1string.cpp",
+              "RelativeToolTip": "gitpr8.1string.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-26T04:06:21.154Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
